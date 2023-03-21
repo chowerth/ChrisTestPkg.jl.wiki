@@ -1,0 +1,16 @@
+# PkgTemplates
+Use [PkgTemplates](https://github.com/JuliaCI/PkgTemplates.jl) to create your julia project.
+1. Add it to your global environment (like v1.9) so it's easily available
+2. Run it in interactive mode and basically select all the defaults. The only thing you'll probably change is the Plugins. I'd use GitHub Actions for CICD and use Coveralls for test coverage
+3. Once the project is created create a GitHub repo with the same name as your new project except ad .jl to the end of it. 
+So "MyTest" becomes "MyTest.jl".
+4. Link your julia project with the remote repo.
+5. Create a coveralls account if you don't have one
+6. Add and link your julia package repository
+`git remote add origin https://github.com/chowerth/ChrisTestPkg.jl.git`
+
+`git branch -M main`
+
+ `git push -u origin main`
+
+7. [Create a GitHub Secret](https://docs.github.com/en/actions/security-guides/encrypted-secrets) with your Coveralls token so your test coverage will work for cicd

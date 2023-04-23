@@ -13,3 +13,6 @@ So "MyTest" becomes "MyTest.jl".
  `git push -u origin main`
 
 7. [Create a GitHub Secret](https://docs.github.com/en/actions/security-guides/encrypted-secrets) with your Coveralls token so your test coverage will work for cicd
+
+# The Manual Way
+Follow this tutorial series: [manual CICD setup](https://www.youtube.com/playlist?list=PLFi8CfyKbgDFYCba471yBhrGc3n2Pd1fu)
